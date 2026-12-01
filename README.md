@@ -2,7 +2,7 @@
 
 **Software Engineer | Next.js • NestJS • React Native | Frontend, Backend, Infra - Whatever the Problem Needs**
 
-Software Engineer with 2+ years of production experience across frontend, backend, and
+Software Engineer with 3+ years of production experience across frontend, backend, and
 infrastructure using Next.js, React, React Native, NestJS, Python, and TypeScript.
 Follows the problem, not the layer - from feature delivery to architecture, performance, SEO,
 caching, and production reliability.
